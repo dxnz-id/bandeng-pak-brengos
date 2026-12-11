@@ -1,3 +1,6 @@
+---
+import presto from '../assets/presto.webp';
+---
 <!doctype html>
 <html lang="id">
 <head><meta charset="utf-8">
@@ -5,7 +8,7 @@
 <title>Bandeng Presto Pak Brengos Asli Juwana by Dibyo Makmur</title>
 <meta name="description" content="Bandeng presto, presto crispy, otak-otak, dan kinco bandeng dari Pak Brengos by Dibyo Makmur, Loram Kulon, Kudus. Pesan lewat WhatsApp.">
 <meta property="og:title" content="Bandeng Presto Pak Brengos Asli Juwana by Dibyo Makmur">
-<meta property="og:image" content="/img/presto.webp">
+<meta property="og:image" content={presto.src}>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b3261e'/%3E%3Cpath d='M5 16c5-8 12-8 17 0-5 8-12 8-17 0zm17 0 6-6v12z' fill='%23fff3d6'/%3E%3C/svg%3E">
 <style is:global>
 @font-face{font-family:Fraunces;src:url(/fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -21,7 +24,7 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:.98;letter-spacing:-.025
 h2{font-size:clamp(2.4rem,6vw,5rem);font-weight:700}
 h3{font-size:clamp(2rem,4vw,3.4rem);font-weight:700}
 .skip{position:absolute;left:-999px;top:8px;background:var(--emas);color:var(--tinta);padding:10px 16px;z-index:9}.skip:focus{left:8px}
-nav{position:sticky;top:0;display:flex;align-items:center;height:76px;padding:0 var(--g);background:var(--daun);color:var(--kertas);border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);z-index:6;transition:background-color .25s,color .25s}
+nav{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px;padding:0 var(--g);background:var(--daun);color:var(--kertas);border-bottom:1px solid color-mix(in srgb,currentColor 15%,transparent);z-index:6;transition:background-color .25s,color .25s}
 nav b{font:800 1.15rem Fraunces,serif}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;border-radius:99px;background:var(--merah);color:#fff;font-weight:700;text-decoration:none;border:0;font-family:inherit;font-size:1rem;cursor:pointer;transition:transform .2s,background .2s}
 .btn:hover{background:#911c16;transform:translateY(-2px)}
@@ -60,6 +63,8 @@ footer{padding:64px var(--g) 130px;display:flex;flex-direction:column;gap:24px;a
  .hero{grid-template-columns:1fr;min-height:0}.hero>div{padding-top:32px}.hero figure{height:62svh}
  .item>figure,.item>div{grid-column:1/-1!important;order:0!important}
  .steps{grid-template-columns:1fr}
+ nav .btn{min-height:40px;padding:8px 16px;font-size:.85rem}
+ nav .nav-lain{display:none}
 }
 @media(prefers-reduced-motion:reduce){nav{transition:none!important}html{scroll-behavior:auto}.btn{transition:none}h1{--soft:1!important}}
 </style>
