@@ -1,0 +1,58 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+
+<a class="skip" href="#produk">Langsung ke produk</a>
+<nav><b class="merek"><img src="/img/ikan.svg" width="196" height="109" alt=""><span>Pak Brengos <small>by Dibyo Makmur</small></span></b></nav>
+<main>
+<header class="hero">
+ <div>
+  <h1 id="judul">Bandeng Presto <em>Pak Brengos</em> Asli Juwana <small>by Dibyo Makmur</small></h1>
+  <p>Dukuh Nongko Payak, RT.05/RW.04, Kauman, Loram Kulon, Jati, Kudus, Jawa Tengah. Menerima pesanan.</p>
+  <a class="btn" href="#produk">Lihat produk</a>
+ </div>
+ <figure><img src="/img/hero.webp" width="1100" height="1408" alt="Deretan bandeng matang beralas daun di dalam keranjang anyaman" fetchpriority="high"></figure>
+</header>
+
+<section class="paper" id="produk">
+ <div class="head"><h2>Produk kami</h2><p>Atur jumlahnya, lalu kirim pesanan lewat WhatsApp. Harga dan stok dikonfirmasi di chat.</p></div>
+ <article class="item" data-n="Bandeng Presto">
+  <figure><img src="/img/presto.webp" width="1100" height="1086" loading="lazy" alt="Tumpukan kardus Bandeng Presto Pak Brengos"></figure>
+  <div><h3>Bandeng Presto</h3><p>Bandeng presto duri lunak, dikemas dalam kardus.</p></div>
+ </article>
+ <article class="item" data-n="Bandeng Presto Crispy">
+  <figure><img src="/img/crispy.webp" width="900" height="1116" loading="lazy" alt="Empat bungkus bandeng presto crispy berbalut tepung renyah"></figure>
+  <div><h3>Presto Crispy</h3><p>Bandeng presto dengan balutan kremes.</p></div>
+ </article>
+ <article class="item" data-n="Otak-Otak Bandeng">
+  <figure><img src="/img/otak.webp" width="900" height="1200" loading="lazy" alt="Empat otak-otak bandeng utuh dalam plastik berlabel"></figure>
+  <div><h3>Otak-Otak Bandeng</h3><p>Daging bandeng berbumbu yang diisikan kembali ke kulitnya.</p></div>
+ </article>
+ <article class="item" data-n="Kinco Ikan Bandeng">
+  <figure><img src="/img/kinco.webp" width="1200" height="900" loading="lazy" alt="Kinco bandeng berkuah di dalam wajan, di sebelahnya deretan bungkusan kertas pesanan"></figure>
+  <div><h3>Kinco Bandeng</h3><p>Jeroan bandeng yang dimasak dengan bumbu dan cabai.</p></div>
+ </article>
+</section>
+
+<section>
+ <div class="head"><h2>Cara pesan</h2></div>
+ <ol class="steps">
+  <li>Tambahkan jumlah tiap olahan yang kamu mau.</li>
+  <li>Tekan “Pesan via WhatsApp”. Daftar pesananmu sudah terisi di chat.</li>
+  <li>Sepakati harga, jadwal, dan cara ambil atau kirim dengan penjual.</li>
+ </ol>
+</section>
+
+<section class="where" id="alamat">
+ <address><h3>Rumah, Kudus</h3>Dukuh Nongko Payak, RT.05/RW.04, Kauman, Loram Kulon, Jati, Kudus, Jawa Tengah<br><a href="https://maps.app.goo.gl/Nsj112qNAt4Ass7r5" target="_blank" rel="noopener">Buka di Google Maps</a></address>
+</section>
+</main>
+<footer>
+ <h2>Hubungi kami</h2>
+ <a class="btn" href="https://wa.me/6281215926189" target="_blank" rel="noopener">Chat 0812 1592 6189</a>
+ <p>Bandeng Presto Pak Brengos Asli Juwana by Dibyo Makmur</p>
+</footer>
+<div class="bar" hidden><span aria-live="polite" id="total"></span><a class="btn" id="kirim" target="_blank" rel="noopener">Pesan via WhatsApp</a></div>
+</Layout>
