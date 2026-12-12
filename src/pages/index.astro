@@ -147,8 +147,50 @@ import ikan from "../assets/ikan.svg";
     >
       Chat 0812 1592 6189
     </a>
+    <button class="game-buka" type="button" data-game>
+      Main: Tangkap Bandeng
+    </button>
     <p>Bandeng Presto Pak Brengos Asli Juwana by Dibyo Makmur</p>
   </footer>
+
+  <dialog id="game" class="game" aria-labelledby="game-judul">
+    <div class="game-inner">
+      <div class="game-head">
+        <h2 id="game-judul">Tangkap Bandeng</h2>
+        <button
+          id="tutup-game"
+          class="game-tutup"
+          type="button"
+          aria-label="Tutup permainan"
+        >
+          ×
+        </button>
+      </div>
+      <p class="game-hud">
+        <span>Skor <b id="skor">0</b></span>
+        <span>Waktu <b id="waktu">30</b> dtk</span>
+        <span>Rekor <b id="rekor">0</b></span>
+      </p>
+      <canvas
+        id="papan"
+        width="480"
+        height="520"
+        aria-label="Papan permainan: gerakkan keranjang untuk menangkap bandeng yang jatuh."
+      >
+        Permainan tangkap bandeng. Tekan tombol Mulai untuk bermain.
+      </canvas>
+      <p class="game-tips">
+        Geser dengan mouse atau jari, atau pakai tombol ← → / A D. Tangkap
+        sebanyak mungkin selama 30 detik.
+      </p>
+      <button id="mulai" class="btn game-mulai" type="button">Mulai</button>
+    </div>
+  </dialog>
+
+  <script>
+    import { initTangkapBandeng } from "../scripts/tangkap-bandeng";
+    initTangkapBandeng();
+  </script>
   <div class="bar" hidden>
     <span aria-live="polite" id="total"></span>
     <a class="btn" id="kirim" target="_blank" rel="noopener">
