@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bandeng-pak-brengos.vercel.app/sitemap.xml
