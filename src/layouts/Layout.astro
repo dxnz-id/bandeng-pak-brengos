@@ -16,6 +16,23 @@ const DESC = 'Bandeng presto, presto crispy, otak-otak, dan kinco bandeng dari P
 <meta property="og:type" content="website">
 <meta property="og:image" content={new URL(presto.src, SITE).href}>
 <meta property="og:url" content={new URL('/', SITE).href}>
+<script type="application/ld+json" is:inline set:html={JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: 'Bandeng Presto Pak Brengos',
+  alternateName: 'Dibyo Makmur',
+  url: new URL('/', SITE).href,
+  image: new URL('/profil-bandeng.jpg', SITE).href,
+  telephone: '+6281215926189',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Dukuh Nongko Payak RT.05/RW.04, Kauman, Loram Kulon',
+    addressLocality: 'Kudus',
+    addressRegion: 'Jawa Tengah',
+    addressCountry: 'ID',
+  },
+  openingHours: 'Mo-Su 06:00-21:00',
+})} />
 <link rel="icon" href="/profil-bandeng.jpg">
 <style is:global>
 @font-face{font-family:Fraunces;src:url(/fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
