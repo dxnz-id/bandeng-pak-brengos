@@ -122,6 +122,24 @@ import ikan from "../assets/ikan.svg";
       </ol>
     </section>
 
+    <section id="tanya">
+      <div class="head">
+        <h2>Pertanyaan sebelum pesan</h2>
+      </div>
+      <dl class="faq">
+        <div><dt>Bandeng presto itu apa?</dt>
+          <dd>Bandeng presto adalah makanan khas Indonesia yang berasal dari Jawa Tengah, berupa ikan bandeng yang dimasak hingga duri dan tulangnya menjadi sangat lunak dan dapat dimakan.</dd></div>
+        <div><dt>Harga bandeng presto berapa?</dt>
+          <dd>Harga terbaru ada di katalog WhatsApp dan disepakati langsung saat chat. Buka katalog atau chat ke 0812 1592 6189.</dd></div>
+        <div><dt>Jam berapa bukanya?</dt>
+          <dd>Buka setiap hari 06.00–21.00 WIB.</dd></div>
+        <div><dt>Bisa dikirim atau ambil langsung?</dt>
+          <dd>Bisa dikirim ke alamatmu, bisa juga ambil langsung di rumah di Loram Kulon, Kudus. Rinciannya disepakati saat chat.</dd></div>
+        <div><dt>Pesanannya lewat mana?</dt>
+          <dd>Pilih produk di halaman ini, tekan "Pesan via WhatsApp", daftar pesanannya sudah terisi otomatis di chat.</dd></div>
+      </dl>
+    </section>
+
     <section class="where" id="alamat">
       <address>
         <h3>Rumah, Kudus</h3>Dukuh Nongko Payak, RT.05/RW.04, Kauman, Loram
@@ -157,4 +175,15 @@ import ikan from "../assets/ikan.svg";
       Pesan via WhatsApp
     </a>
   </div>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: 'Bandeng presto itu apa?', acceptedAnswer: { '@type': 'Answer', text: 'Bandeng presto adalah makanan khas Indonesia yang berasal dari Jawa Tengah, berupa ikan bandeng yang dimasak hingga duri dan tulangnya menjadi sangat lunak dan dapat dimakan.' } },
+      { '@type': 'Question', name: 'Harga bandeng presto berapa?', acceptedAnswer: { '@type': 'Answer', text: 'Harga terbaru ada di katalog WhatsApp dan disepakati langsung saat chat. Buka katalog atau chat ke 0812 1592 6189.' } },
+      { '@type': 'Question', name: 'Jam berapa bukanya?', acceptedAnswer: { '@type': 'Answer', text: 'Buka setiap hari 06.00–21.00 WIB.' } },
+      { '@type': 'Question', name: 'Bisa dikirim atau ambil langsung?', acceptedAnswer: { '@type': 'Answer', text: 'Bisa dikirim ke alamatmu, bisa juga ambil langsung di rumah di Loram Kulon, Kudus. Rinciannya disepakati saat chat.' } },
+      { '@type': 'Question', name: 'Pesanannya lewat mana?', acceptedAnswer: { '@type': 'Answer', text: 'Pilih produk di halaman ini, tekan "Pesan via WhatsApp", daftar pesanannya sudah terisi otomatis di chat.' } },
+    ],
+  })} />
 </Layout>
