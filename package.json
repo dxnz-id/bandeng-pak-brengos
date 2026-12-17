@@ -16,6 +16,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@img/sharp-wasm32": "^0.35.6",
     "typescript": "^6.0.3"
   }
 }
